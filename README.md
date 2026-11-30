@@ -20,6 +20,7 @@ parser; the history of every moved file came along.
 - [`findout`](experiments/findout/) — Finding out: teach a small borrowed model the loop, not the facts
 - [`findout2`](experiments/findout2/) — Findout pilot (v2)
 - [`factcheck`](experiments/factcheck/) — Draft -> fact-check: small models answer with Wikipedia/Wikidata tools, then review (and fix) their own answer; Haiku baseline
+- [`ffn-sparsity`](experiments/ffn-sparsity/) — FFN sparsity: can a phone load only the feed-forward neurons a token uses? Qwen3.5 0.8B needs about half of them, and predicting which half (even a layer ahead) costs 42% perplexity
 - [`finetune`](experiments/finetune/) — Fine-tune test
 - [`gemma-traces`](experiments/gemma-traces/) — Gemma traces: what Gemma 4 E4B and E2B think on 38 messy, real-style prompts, as input to Squiggle's training template
 - [`gpu-loss`](experiments/gpu-loss/) — GPU loss and recovery: what happens when a phone browser takes the GPU away
